@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AM Preset</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MIKA <span>OBAKI</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#presets">Presets</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <p class="tag">ALIGHT MOTION</p>
+
+        <h1>
+            Mika Web<br>
+            <span>Tersedia 5mb & Xml.</span>
+        </h1>
+
+        <p>
+            Cari Preset Sesuai Yang Kalian Inginkan
+        </p>
+
+        <a href="#presets" class="main-btn">
+            Cari Preset
+        </a>
+    </div>
+
+</section>
+
+<section class="preset-section" id="presets">
+
+    <div class="section-header">
+
+        <div>
+            <p class="tag">Kategori</p>
+            <h2>Pilih Kategori Yang Anda Inginkan</h2>
+        </div>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search preset..."
+        >
+
+    </div>
+
+    
+<div class="categories">
+    <button class="active" onclick="filterPreset('all')">
+        All
+    </button>
+
+    <button onclick="filterPreset('phonk')">
+        Phonk
+    </button>
+
+    <button onclick="filterPreset('soft-spoken')">
+        Soft Spoken
+    </button>
+
+    <button onclick="filterPreset('kane')">
+        Kane
+    </button>
+
+    <button onclick="filterPreset('kece')">
+        Kece
+    </button>
+
+    <button onclick="filterPreset('japan-style')">
+        Japan Style
+    </button>
+</div>
+
+
+    <div class="preset-grid" id="presetGrid">
+
+        <!-- PRESET 1 -->
+
+        <div class="preset-card" data-category="soft-spoken">
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.tiktok.com/player/v1/7721905675789438260?controls=1&description=0&music_info=0&autoplay=0"
+                    allow="fullscreen"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Mika Obaki">
+                </iframe>
+
+            </div>
+
+            <div class="preset-info">
+
+                <span class="category">soft-spoken</span>
+
+                <h3>Dj Tragedi Kamar Mandi</h3>
+
+                <p>Alight Motion</p>
+
+                <a
+                    href="https://alightcreative.com/am/share/u/daoIbumwGrOjKPckz2JTLXccJIO2/p/YpTWLTifxT-9a046907c3ffafa2"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="download-btn">
+
+                    Preset 5mb
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRESET 2 -->
+
+        <div class="preset-card" data-category="velocity">
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.tiktok.com/player/v1/7721777578989653254?_r=1&_t=ZS-9CQmm1hdmCK"
+                    allow="fullscreen"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Mika Obaki">
+                </iframe>
+
+            </div>
+
+            <div class="preset-info">
+
+                <span class="category">kane</span>
+
+                <h3>Dj Bukan Superstar</h3>
+
+                <p>Alight Motion</p>
+
+                <a
+                    href="https://alightcreative.com/am/share/u/daoIbumwGrOjKPckz2JTLXccJIO2/p/zFWWUoIeYw-75bf3df4954ddd1a"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="download-btn">
+
+                    Preset 5mb
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRESET 3 -->
+
+        <div class="preset-card" data-category="soft-spoken">
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.tiktok.com/player/v1/7721885861092101428?_r=1&_t=ZS-9CQnOUWnwvc"
+                    allow="fullscreen"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Mika Obaki">
+                </iframe>
+
+            </div>
+
+            <div class="preset-info">
+
+                <span class="category">soft-spoken</span>
+
+                <h3>Dj Lugu</h3>
+
+                <p>Alight Motion</p>
+
+                <a
+                    href="https://alightcreative.com/am/share/u/daoIbumwGrOjKPckz2JTLXccJIO2/p/jjEuCX7TtQ-edbb711984c07aa6"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="download-btn">
+
+                    Preset 5mb
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Surya -->
+
+        <div class="preset-card" data-category="kane">
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.tiktok.com/player/v1/7721755151014382854?_r=1&_t=ZS-9CQoAH3gxG8"
+                    allow="fullscreen"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Surya Preset">
+                </iframe>
+
+            </div>
+
+            <div class="preset-info">
+
+                <span class="category">kane</span>
+
+                <h3>Dj Love Story</h3>
+
+                <p>Alight Motion</p>
+
+                <a
+                    href="https://alightcreative.com/am/share/u/kS20grWplOWspwIiXKxVw3kedTq1/p/79HdN22sBQ-5a1781f0affa46ff"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="download-btn">
+
+                    Preset 5mb
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="preset-card" data-category="soft-spoken">
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.tiktok.com/player/v1/7718649532799569159?_r=1&_t=ZS-9CQoybVWL1p"
+                    allow="fullscreen"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Surya Preset">
+                </iframe>
+
+            </div>
+
+            <div class="preset-info">
+
+                <span class="category">soft-spoken</span>
+
+                <h3>Dj Sayang</h3>
+
+                <p>Alight Motion</p>
+
+                <a
+                    href="https://alightcreative.com/am/share/u/kS20grWplOWspwIiXKxVw3kedTq1/p/v4uKlHytlZ-64858c5c319dfa58"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="download-btn">
+
+                    Preset 5mb
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="preset-card" data-category="kane">
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.tiktok.com/player/v1/7719084002077986066?_r=1&_t=ZS-9CQp4ZYWzOG"
+                    allow="fullscreen"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Surya Preset">
+                </iframe>
+
+            </div>
+
+            <div class="preset-info">
+
+                <span class="category">kane</span>
+
+                <h3>Dj Aduh Jan Ganggu</h3>
+
+                <p>Alight Motion</p>
+
+                <a
+                    href="https://alightcreative.com/am/share/u/kS20grWplOWspwIiXKxVw3kedTq1/p/u65ACTVZOU-f7574e421fac6fff"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="download-btn">
+
+                    Preset 5mb
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="preset-card" data-category="kece">
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.tiktok.com/player/v1/7718338547094244615?_r=1&_t=ZS-9CQpfuwBXpl"
+                    allow="fullscreen"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Surya Preset">
+                </iframe>
+
+            </div>
+
+            <div class="preset-info">
+
+                <span class="category">kece</span>
+
+                <h3>Dj Tabrak-Tabrak Masuk</h3>
+
+                <p>Alight Motion</p>
+
+                <a
+                    href="https://alightcreative.com/am/share/u/kS20grWplOWspwIiXKxVw3kedTq1/p/KSPwrxsWo3-006fda5627c1df1f"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="download-btn">
+
+                    Preset 5mb
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="preset-card" data-category="kece">
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.tiktok.com/player/v1/7717939596172037384?_r=1&_t=ZS-9CQps0A6ByG"
+                    allow="fullscreen"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Surya Preset">
+                </iframe>
+
+            </div>
+
+            <div class="preset-info">
+
+                <span class="category">kece</span>
+
+                <h3>Dj Ciperipampam</h3>
+
+                <p>Alight Motion</p>
+
+                <a
+                    href="https://alightcreative.com/am/share/u/kS20grWplOWspwIiXKxVw3kedTq1/p/J6GveUQ6zY-dfbfa554c9d71e0d"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="download-btn">
+
+                    Preset 5mb
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer id="about">
+
+    <h2>!! INFORMASI GUYS !!</h2>
+
+    <p>Jangan Sembarang NgeRe-Upload Presetnya Ya Guys, Dikarnakan Ada Beberapa Pembuat Preset Yang Memang Harus Meminta Izin Si Pembuat.</p>
+
+    <p>© Makasi Yang Udah Mampir Ke Web :3</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

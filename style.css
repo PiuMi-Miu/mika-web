@@ -1,0 +1,343 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #090909;
+    --dark: #101010;
+    --card: #151515;
+    --red: #b00020;
+    --red-light: #b00020;
+    --text: #ffffff;
+    --muted: #999999;
+}
+
+body {
+    background: var(--black);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--dark);
+    border-bottom: 1px solid #351015;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--red-light);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    transition: .2s;
+}
+
+nav a:hover {
+    color: var(--red-light);
+}
+
+/* HERO */
+
+
+
+.hero {
+    min-height: 500px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.88),
+            rgba(10, 0, 0, 0.45)
+        ),
+        url("https://plain-apac-prod-public.komododecks.com/202612/22/4F34t3Ib15XoJE2N1xp2/image.jpg");
+
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* RED LIGHT EFFECT */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    right: 5%;
+    top: 20%;
+
+    background: #b00020;
+    filter: blur(130px);
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+/* KEEP CONTENT ABOVE BACKGROUND */
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+
+.tag {
+    color: var(--red-light);
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    color: var(--red-light);
+}
+
+.hero-content > p:not(.tag) {
+    color: #aaa;
+    margin: 20px 0;
+}
+
+/* MAIN BUTTON */
+
+.main-btn,
+.download-btn {
+    display: inline-block;
+    background: linear-gradient(
+        135deg,
+        #850018,
+        #d00020
+    );
+    color: white;
+    padding: 13px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.main-btn:hover,
+.download-btn:hover {
+    background: var(--red-light);
+    box-shadow: 0 5px 20px #ef233c33;
+    transform: translateY(-2px);
+}
+
+/* PRESET SECTION */
+
+.preset-section {
+    padding: 70px 8%;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.section-header h2 {
+    font-size: 32px;
+}
+
+/* SEARCH */
+
+#search {
+    background: #171313;
+    border: 1px solid #392025;
+    color: white;
+    padding: 13px;
+    border-radius: 7px;
+}
+
+#search:focus {
+    outline: none;
+    border-color: var(--red-light);
+}
+
+/* CATEGORIES */
+
+.categories {
+    display: flex;
+    gap: 10px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.categories button {
+    padding: 10px 20px;
+    background: #171313;
+    color: #aaa;
+    border: 1px solid #392025;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.categories button.active,
+.categories button:hover {
+    background: var(--red);
+    border-color: var(--red-light);
+    color: white;
+}
+
+/* PRESET GRID */
+
+.preset-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.preset-card {
+    background: var(--card);
+    border: 1px solid #302020;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.preset-card:hover {
+    border-color: #9e1b32;
+    box-shadow: 0 8px 25px #b0002022;
+    transform: translateY(-3px);
+}
+
+/* VIDEO */
+
+.video-container {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    background: #080808;
+    overflow: hidden;
+    position: relative;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: none;
+}
+
+.video-placeholder {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    background: linear-gradient(
+        145deg,
+        #250b10,
+        #080808
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--red-light);
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+/* PRESET INFO */
+
+.preset-info {
+    padding: 20px;
+}
+
+.category {
+    color: var(--red-light);
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.preset-info h3 {
+    margin: 12px 0;
+}
+
+.preset-info p {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* DOWNLOAD */
+
+.download-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 50px;
+    text-align: center;
+    background: #0d0d0d;
+    border-top: 1px solid #351015;
+    color: #777;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+    header {
+        padding: 0 5%;
+    }
+
+    nav {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .preset-section {
+        padding: 45px 5%;
+    }
+}
